@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This repository is archived.** It now lives in the monorepo
+> [plumberphp/plumber](https://github.com/plumberphp/plumber) and is published as
+> [`plumberphp/frankenphp`](https://packagist.org/packages/plumberphp/frankenphp) (namespace `Plumber\\`).
+> Docs: [plumberphp.dev](https://plumberphp.dev). Upgrading: [plumberphp.dev/guide/packages](https://plumberphp.dev/guide/packages#upgrading-to-plumberphp).
+
 # plumber-frankenphp
 
 [FrankenPHP](https://frankenphp.dev) worker runtime for [plumber-php](https://github.com/nandordudas/plumber-php):
